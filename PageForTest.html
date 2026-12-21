@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Эксперимент: визуальная сложность интерфейса</title>
+  <link href="https://unpkg.com/jspsych@8/css/jspsych.css" rel="stylesheet">
+  <style>
+    /* Наложение кнопок на изображение */
+    .jspsych-image-button-response-stimulus {
+      max-width: 900px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Подключение jsPsych и плагинов -->
+  <script src="https://unpkg.com/jspsych@8"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-image-button-response@2"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-preload@2"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-survey-likert@2"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-html-button-response@2"></script>
+
+  <!-- Скрипт эксперимента -->
+  <script src="ScriptFotTest.js"></script>
+</body>
+</html>
